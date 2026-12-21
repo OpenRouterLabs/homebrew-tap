@@ -1,26 +1,26 @@
 class Ori < Formula
   desc "CLI for running coding agents and building declarative agents"
   homepage "https://github.com/OpenRouterIncubator/ori"
-  version "0.18.5+eeae653"
+  version "0.20.3+9e38eb1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.18.5-eeae653/ori-darwin-arm64"
-      sha256 "9a4b4c7586ea7c89e0b5561189b74c6b9a03fab296c2f77b28d7bb4d906e4b08"
+      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.20.3-9e38eb1/ori-darwin-arm64"
+      sha256 "a5bcd3adfda1891b72455811c37056e4b023ff819d430130c11cc145d1a27e2a"
     else
-      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.18.5-eeae653/ori-darwin-x64"
-      sha256 "8a9c08dc37517abb03a88df0d372021f40074def438ea3bfbe7bee7c678dbde6"
+      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.20.3-9e38eb1/ori-darwin-x64"
+      sha256 "c1d24c70311b3c689c837088cf611e832aa1a8e2f10870fca9a41a6b802c66d6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.18.5-eeae653/ori-linux-arm64"
-      sha256 "4c78e94f30aca6ba01c9f3a5e13d386c7785a7e8c77529b023982b8df1d6b957"
+      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.20.3-9e38eb1/ori-linux-arm64"
+      sha256 "1acc75ab0568a5ea7458970ef41d97136449c8e8e17af552f57495afd3a445a8"
     else
-      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.18.5-eeae653/ori-linux-x64"
-      sha256 "c98b92abaf26f28ce8940367d33e7bee705c872f6d9e635ef173a65a1a646d8b"
+      url "https://github.com/OpenRouterLabs/ori-releases/releases/download/cli-0.20.3-9e38eb1/ori-linux-x64"
+      sha256 "01111f9f25339d41bd1042ce47b6996a2d482375c331bfe5a6b1824c98f51c4f"
     end
   end
 
